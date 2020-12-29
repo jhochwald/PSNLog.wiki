@@ -1,1 +1,1 @@
-_Copyright (c) 2020, Joerg Hochwald, with contribution off Maik Koster._
+_Copyright (c) 2020, Joerg Hochwald, with contribution of Maik Koster._
